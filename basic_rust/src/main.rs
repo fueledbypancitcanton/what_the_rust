@@ -6,6 +6,9 @@ fn main() {
     console_input::run();
 
     // call get_full_name function
-    let myresult = functions::get_full_name("Jules", "Tabuno");
+    let myresult = functions::helpers::get_full_name("Jules", "Tabuno");
     println!("{}", myresult);
+
+    let age = functions::another_module::add_age_5(32);
+    print!("{}", age);
 }
