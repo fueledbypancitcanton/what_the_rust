@@ -1,3 +1,4 @@
+#[allow(dead_code)] // silences warnings about unused code.
 pub fn run() {   
     // Output (Print Text)
     println!("Hello, world!");
